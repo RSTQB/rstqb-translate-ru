@@ -468,20 +468,27 @@
 | wild pointer | дикий указатель |
 | 3D model | Трехмерная модель |
 | Accelerometer | Акселерометр |
+| ADKAR® | ADKAR® |
+| agile scaling framework | фреймворков масштабирования гибкости |
 | AI chatbot | ИИ-чатбот |
 | Ambient | Звуковое окружение |
 | analyze | проанализировать |
 | Animation | Анимация |
+| anti pattern | Неэффективная практика (антипаттерн) |
 | apply | применить |
 | auditability | Проверяемость |
 | back-to-back testing | сравнительное тестирование |
 | Background sound | Фоновый звук |
 | backlog | набор планируемых задач (бэклог) |
 | Binaural effect | Бинауральный эффект |
+| blue/green deployment | Сине/Зеленое развертывание |
 | Boss | Босс |
 | business agility | Гибкость бизнеса |
 | calculation testing | Тестирование вычислений |
+| canary release | Канареечный релиз |
 | change leadership | Лидерство в изменениях |
+| chaos engineering | Хаос-инженерия |
+| CI/CD | Непрерывная интеграция/Непрерывное развертывание (CI/CD) |
 | classify | классифицировать |
 | Client mechanics | Клиентские механики |
 | coaching | наставничество (коучинг) |
@@ -514,6 +521,7 @@
 | deployment | развертывание |
 | design | проектировать |
 | detect | обнаружить |
+| DevOps infinite loop | Цикл DevOps |
 | differentiate | различить |
 | director of testing/quality | директор по качеству |
 | distinguish | выделить |
@@ -530,6 +538,7 @@
 | Extrapolation | экстраполяция |
 | extreme programming | экстремальное программирование |
 | Feature | Признак |
+| feature toggle | переключатель функционала |
 | Few-shot prompting | создание инструкций к ИИ с использованием нескольких примеров |
 | Fighting | Симулятор единоборств |
 | Fine-tuning | Дообучение |
@@ -556,6 +565,7 @@
 | Historical accuracy | Историческая точность |
 | Hit box | Область попадания |
 | human-centered design | Проектирование, ориентированное на человека |
+| hypothesis-driven development | разработка на основе гипотез |
 | hypothesize | выдвинуть гипотезу |
 | implement | реализовать |
 | improvement implementation strategy | стратегия внедрения усовершенствований |
@@ -570,8 +580,12 @@
 | kata | Доведенный до автоматизма навык |
 | keyword | ключевое слово |
 | Lag | Задержка |
+| lagging indicator | отстающий показатель / показатель результатов |
 | Large language model (LLM) | Большая языковая модель (LLM) |
 | lead time | Время выполнения |
+| leading indicator | прогнозирующий индикатор |
+| lean thinking | бережливое мышление |
+| LeSS | крупномасштабный Scrum |
 | lessons learned | извлечённые уроки |
 | Level 1: Remember | запомнить |
 | Level 2: Understand | понять |
@@ -591,13 +605,16 @@
 | Mapping | Маппинг |
 | Meta mechanics | Мета-механики |
 | Meta prompting | Высокоуровневое создание инструкций к ИИ |
+| microservice | микросервис |
 | milestone | веха |
 | milestone tracking | отслеживание вех |
+| MMF | Минимальная рыночная функциональность (МРФ) |
 | Mobile object (Mob) | Мобильный объект (моб) |
 | monitor | контролировать |
 | Morphing | Трансформация |
 | Multimodal model | Мультимодальная модель |
 | Multiplatform | Многоплатформенность |
+| MVP | Минимально жизнеспособный продукт (МЖП) |
 | Narrative | Повествование |
 | natural language processing (NLP) | Обработка естественного языка |
 | Noise | Шум |
@@ -653,6 +670,7 @@
 | risk avoidance | Избежание риска |
 | risk transfer | Передача риска |
 | Role-playing game (RPG) | Ролевая игра (RPG) |
+| SAFe® | SAFe® |
 | Scene lighting | Освещение сцены |
 | SDLC | SDLC |
 | select | выбрать |
@@ -681,6 +699,10 @@
 | swarming | Командное поведение |
 | Symbolic AI | Символический ИИ |
 | System prompt | Системная инструкция |
+| systems thinking | Системное мышление |
+| tailoring-down approach | исключающий подход |
+| tailoring-up approach | расширяющий подход |
+| technical debt | технический долг |
 | Temperature | Температура |
 | Terrain | Элементы игровой поверхности (террейн) |
 | test activity | активность тестирования |
