@@ -466,8 +466,20 @@
 | white-box test technique | тестирование методом белого ящика |
 | Wideband Delphi | широкополосный метод Дельфи |
 | wild pointer | дикий указатель |
+| critical success factor | решающий фактор успеха |
 | director of testing/quality | директор по качеству |
+| improvement implementation strategy | стратегия внедрения усовершенствований |
+| improvement opportunity | возможность для совершенствования |
+| Initiating, Diagnosing, Establishing, Acting, Learning | инициирование, диагностика, установление, действие и обучение |
+| lessons learned | извлечённые уроки |
+| managerial review | управленческое рецензирование |
+| milestone | веха |
+| milestone tracking | отслеживание вех |
+| organizational context | организационный контекст |
+| plan-do-check-act cycle | цикл «Планирование — выполнение — проверка — корректировка» |
+| precise measurable assertion | точная и измеримая проверка условия |
 | SDLC | SDLC |
 | senior test manager | старший руководитель тестирования |
 | Test Management Expert | руководитель тестирования экспертного уровня |
+| test progress dashboard | сводная таблица прогресса тестирования |
 | TME | руководитель тестирования |
