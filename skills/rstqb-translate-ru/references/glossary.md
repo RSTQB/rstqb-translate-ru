@@ -472,9 +472,12 @@
 | auditability | Проверяемость |
 | back-to-back testing | сравнительное тестирование |
 | backlog | набор планируемых задач (бэклог) |
+| business agility | Гибкость бизнеса |
 | calculation testing | Тестирование вычислений |
+| change leadership | Лидерство в изменениях |
 | classify | классифицировать |
 | coaching | наставничество (коучинг) |
+| community of practice | Профессиональное сообщество |
 | compare | сравнить |
 | component integration | интеграция компонентов |
 | construct | конструировать |
@@ -493,6 +496,7 @@
 | defect triage committee | комиссия по сортировке дефектов |
 | Definition of Done | критерии завершенности |
 | Definition of Ready | критерии готовности |
+| delivery team | Релизная команда |
 | deployment | развертывание |
 | design | проектировать |
 | detect | обнаружить |
@@ -513,6 +517,8 @@
 | Few-shot prompting | создание инструкций к ИИ с использованием нескольких примеров |
 | Fine-tuning | Дообучение |
 | flexibility | гибкость |
+| flow | Поток |
+| flow efficiency | Эффективность потока |
 | Foundation LLM | Базовая большая языковая модель |
 | functional testing | функциональное тестирование |
 | generate | генерировать |
@@ -526,13 +532,16 @@
 | implement | реализовать |
 | improvement implementation strategy | стратегия внедрения усовершенствований |
 | improvement opportunity | возможность для совершенствования |
+| infrastructure-as-code | Инфраструктура как код |
 | Initiating, Diagnosing, Establishing, Acting, Learning | инициирование, диагностика, установление, действие и обучение |
 | Instruction-tuned LLM | LLM, дообученная на инструкциях |
 | interpret | интерпретировать |
 | interview | собеседование |
 | judge | судить |
+| kata | Доведенный до автоматизма навык |
 | keyword | ключевое слово |
 | Large language model (LLM) | Большая языковая модель (LLM) |
+| lead time | Время выполнения |
 | lessons learned | извлечённые уроки |
 | Level 1: Remember | запомнить |
 | Level 2: Understand | понять |
@@ -549,11 +558,14 @@
 | monitor | контролировать |
 | Multimodal model | Мультимодальная модель |
 | natural language processing (NLP) | Обработка естественного языка |
+| observability | Наблюдаемость |
 | One-shot prompting | создание запросов к ИИ с использованием одного примера |
 | ongoing | непрерывно |
 | organizational context | организационный контекст |
 | outline | выделить |
+| percent complete and accurate | Процент завершенности и точности |
 | periodic risk assessment | Периодическая оценка рисков |
+| phase containment effectiveness | Эффективность фазовой локализации |
 | plan | планировать |
 | plan-do-check-act cycle | цикл «Планирование — выполнение — проверка — корректировка» |
 | planning poker | покер планирования |
@@ -561,6 +573,7 @@
 | prepare | подготовить |
 | prioritize | расставить приоритеты |
 | process metrics | метрики процесса |
+| processing time | Время обработки |
 | produce | произвести |
 | product backlog | набор планируемых задач продукта |
 | product metrics | метрики продукта |
@@ -568,6 +581,7 @@
 | Prompt | Инструкция (промпт) |
 | Prompt chaining | Цепочка инструкций |
 | Prompt engineering | Проектирование инструкций |
+| quality improvement | Совершенствование качества |
 | Reasoning LLM | Рассуждающая большая языковая модель |
 | recall | запомнить |
 | recognize | узнать |
@@ -585,11 +599,13 @@
 | Shadow AI | Теневой ИИ |
 | Small language model (SML) | Малая языковая модель (SLM) |
 | smoke test | тестирование минимальной работоспособности (smoke) |
+| software quality management | Управление качеством ПО |
 | stakeholders | заинтересованные стороны |
 | state transition diagram | диаграмма перехода состояний |
 | substantive testing | Тестирование по существу |
 | summarize | обобщить |
 | supporting company | сторонняя организация (поставщик) |
+| swarming | Командное поведение |
 | Symbolic AI | Символический ИИ |
 | System prompt | Системная инструкция |
 | Temperature | Температура |
@@ -606,6 +622,7 @@
 | time travel testing | Тестирование с изменением времени |
 | TME | руководитель тестирования |
 | Tokenization | Токенизация |
+| traditional software quality management | Традиционное управление качеством ПО |
 | training provider | организатор обучения |
 | Transformer | Трансформер |
 | UI tests | тесты пользовательского интерфейса |
@@ -613,8 +630,13 @@
 | usability evaluation | Оценка практичности |
 | use | использовать |
 | User prompt | Пользовательская инструкция |
+| value stream | Поток создания ценности |
+| value stream mapping | Визуализация потока создания ценности |
+| value-driven | Ориентированность на получение ценности |
 | Vector database | Векторная база данных |
 | Vision-language model | Визуально-языковая модель |
+| wait time | Время ожидания |
 | work products | рабочие продукты |
+| working step | Рабочий шаг |
 | workshop | обсуждение |
 | Zero-shot prompting | Создание запросов к ИИ без использования примеров |
