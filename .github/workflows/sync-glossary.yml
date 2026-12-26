@@ -1,0 +1,52 @@
+name: Обновление глоссария ISTQB
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'  # Понедельник, 09:00 по Москве
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: sync-istqb-glossary
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BRANCH: automation/istqb-glossary
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Сверить термины с API ISTQB
+        shell: bash
+        run: |
+          python3 .github/scripts/sync_glossary.py > "$RUNNER_TEMP/istqb.md"
+          cat "$RUNNER_TEMP/istqb.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Проверить ветку на наличие ручных правок
+        shell: bash
+        run: |
+          if git show-ref --verify --quiet "refs/remotes/origin/$BRANCH"; then
+            git log --format='%ce' "HEAD..origin/$BRANCH" > "$RUNNER_TEMP/committers"
+            if grep -Fvxq '41898282+github-actions[bot]@users.noreply.github.com' "$RUNNER_TEMP/committers"; then
+              echo "::error::В ветке $BRANCH есть ручные изменения. Проверьте их перед обновлением."
+              exit 1
+            fi
+          fi
+
+      - name: Создать или обновить PR с изменениями
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          branch: ${{ env.BRANCH }}
+          base: main
+          add-paths: skills/rstqb-translate-ru/references/glossary.md
+          commit-message: Обновить глоссарий ISTQB
+          title: Обновить глоссарий ISTQB
+          body-path: ${{ runner.temp }}/istqb.md
