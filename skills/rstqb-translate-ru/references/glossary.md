@@ -542,6 +542,7 @@
 | functional testing | функциональное тестирование |
 | Gamepad | Двуручный игровой контроллер |
 | Gameplay | Игровой процесс |
+| gameplay mechanics | механики игрового процесса |
 | generate | генерировать |
 | Generative AI (GenAI) | Генеративный искусственный интеллект (ИИ) |
 | Generative pre-trained transformer (GPT) | Генеративный предобученный трансформер (GPT) |
@@ -600,6 +601,7 @@
 | Narrative | Повествование |
 | natural language processing (NLP) | Обработка естественного языка |
 | Noise | Шум |
+| non-gameplay mechanics | неигровые механики |
 | Non-player character (NPC) | Неигровой персонаж (NPC) |
 | observability | Наблюдаемость |
 | Occlusion | Окклюзия |
