@@ -466,6 +466,7 @@
 | white-box test technique | тестирование методом белого ящика |
 | Wideband Delphi | широкополосный метод Дельфи |
 | wild pointer | дикий указатель |
+| AI chatbot | ИИ-чатбот |
 | analyze | проанализировать |
 | apply | применить |
 | back-to-back testing | сравнительное тестирование |
@@ -475,11 +476,13 @@
 | compare | сравнить |
 | component integration | интеграция компонентов |
 | construct | конструировать |
+| Context window | Контекстное окно |
 | coordinate | координировать |
 | create | создать |
 | critical success factor | решающий фактор успеха |
 | critique | критиковать |
 | deconstruct | разобрать |
+| Deep learning | Глубокое обучение |
 | defect triage committee | комиссия по сортировке дефектов |
 | Definition of Done | критерии завершенности |
 | Definition of Ready | критерии готовности |
@@ -490,24 +493,38 @@
 | director of testing/quality | директор по качеству |
 | distinguish | выделить |
 | domain-driven design | проектирование на основе знания предметной области |
+| Embedding | Векторное представление |
+| equivalence partition | эквивалентная область |
 | evaluate | оценить |
 | exemplify | объяснить на примерах |
 | explain | объяснить |
+| exploratory testing | исследовательское тестирование |
 | Extrapolation | экстраполяция |
 | extreme programming | экстремальное программирование |
+| Feature | Признак |
+| Few-shot prompting | создание инструкций к ИИ с использованием нескольких примеров |
+| Fine-tuning | Дообучение |
+| flexibility | гибкость |
+| Foundation LLM | Базовая большая языковая модель |
 | functional testing | функциональное тестирование |
 | generate | генерировать |
+| Generative AI (GenAI) | Генеративный искусственный интеллект (ИИ) |
+| Generative pre-trained transformer (GPT) | Генеративный предобученный трансформер (GPT) |
 | give examples | привести примеры |
 | goal question metric (GQM) | Цель - Вопрос - Метрика |
+| Hallucination | Галлюцинация |
 | human-centered design | Проектирование, ориентированное на человека |
 | hypothesize | выдвинуть гипотезу |
 | implement | реализовать |
 | improvement implementation strategy | стратегия внедрения усовершенствований |
 | improvement opportunity | возможность для совершенствования |
 | Initiating, Diagnosing, Establishing, Acting, Learning | инициирование, диагностика, установление, действие и обучение |
+| Instruction-tuned LLM | LLM, дообученная на инструкциях |
 | interpret | интерпретировать |
 | interview | собеседование |
 | judge | судить |
+| keyword | ключевое слово |
+| Large language model (LLM) | Большая языковая модель (LLM) |
 | lessons learned | извлечённые уроки |
 | Level 1: Remember | запомнить |
 | Level 2: Understand | понять |
@@ -515,10 +532,16 @@
 | Level 4: Analyze | проанализировать |
 | Level 5: Evaluate | оценить |
 | Level 6: Create | создать |
+| LLMOps | Операции с большими языковыми моделями (LLMOps) |
+| machine learning (ML) | Машинное обучение |
 | managerial review | управленческое рецензирование |
+| Meta prompting | Высокоуровневое создание инструкций к ИИ |
 | milestone | веха |
 | milestone tracking | отслеживание вех |
 | monitor | контролировать |
+| Multimodal model | Мультимодальная модель |
+| natural language processing (NLP) | Обработка естественного языка |
+| One-shot prompting | создание запросов к ИИ с использованием одного примера |
 | ongoing | непрерывно |
 | organizational context | организационный контекст |
 | outline | выделить |
@@ -533,21 +556,32 @@
 | product backlog | набор планируемых задач продукта |
 | product metrics | метрики продукта |
 | project metrics | метрики проекта |
+| Prompt | Инструкция (промпт) |
+| Prompt chaining | Цепочка инструкций |
+| Prompt engineering | Проектирование инструкций |
+| Reasoning LLM | Рассуждающая большая языковая модель |
 | recall | запомнить |
 | recognize | узнать |
 | release | выпуск программного продукта |
+| Retrieval-augmented generation (RAG) | Генерация с дополненной выборкой (RAG) |
 | return on investment (ROI) | возврат инвестиций (ROI) |
 | SDLC | SDLC |
 | select | выбрать |
 | senior test manager | старший руководитель тестирования |
 | service tests | сервисные тесты |
+| Shadow AI | Теневой ИИ |
+| Small language model (SML) | Малая языковая модель (SLM) |
 | smoke test | тестирование минимальной работоспособности (smoke) |
 | stakeholders | заинтересованные стороны |
 | state transition diagram | диаграмма перехода состояний |
 | summarize | обобщить |
 | supporting company | сторонняя организация (поставщик) |
+| Symbolic AI | Символический ИИ |
+| System prompt | Системная инструкция |
+| Temperature | Температура |
 | test activity | активность тестирования |
 | test environment items | элементы тестового окружения |
+| test implementation | реализация теста |
 | Test Management Expert | руководитель тестирования экспертного уровня |
 | test monitoring and test control | мониторинг тестирования и контроль тестирования |
 | test plan | план тестирования |
@@ -556,10 +590,16 @@
 | three-point estimation | оценка по трем точкам |
 | time to market | Время до начала эксплуатации |
 | TME | руководитель тестирования |
+| Tokenization | Токенизация |
 | training provider | организатор обучения |
+| Transformer | Трансформер |
 | UI tests | тесты пользовательского интерфейса |
 | unit tests | модульные тесты |
 | usability evaluation | Оценка практичности |
 | use | использовать |
+| User prompt | Пользовательская инструкция |
+| Vector database | Векторная база данных |
+| Vision-language model | Визуально-языковая модель |
 | work products | рабочие продукты |
 | workshop | обсуждение |
+| Zero-shot prompting | Создание запросов к ИИ без использования примеров |
