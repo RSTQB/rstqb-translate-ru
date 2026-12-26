@@ -468,6 +468,7 @@
 | wild pointer | дикий указатель |
 | analyze | проанализировать |
 | apply | применить |
+| back-to-back testing | сравнительное тестирование |
 | backlog | набор планируемых задач (бэклог) |
 | classify | классифицировать |
 | coaching | наставничество (коучинг) |
@@ -478,6 +479,7 @@
 | critical success factor | решающий фактор успеха |
 | critique | критиковать |
 | deconstruct | разобрать |
+| defect triage committee | комиссия по сортировке дефектов |
 | design | проектировать |
 | detect | обнаружить |
 | differentiate | различить |
@@ -486,6 +488,7 @@
 | evaluate | оценить |
 | exemplify | объяснить на примерах |
 | explain | объяснить |
+| functional testing | функциональное тестирование |
 | generate | генерировать |
 | give examples | привести примеры |
 | goal question metric (GQM) | Цель - Вопрос - Метрика |
@@ -513,18 +516,24 @@
 | outline | выделить |
 | plan | планировать |
 | plan-do-check-act cycle | цикл «Планирование — выполнение — проверка — корректировка» |
+| planning poker | покер планирования |
 | precise measurable assertion | точная и измеримая проверка условия |
 | prepare | подготовить |
 | prioritize | расставить приоритеты |
+| process metrics | метрики процесса |
 | produce | произвести |
+| product metrics | метрики продукта |
+| project metrics | метрики проекта |
 | recall | запомнить |
 | recognize | узнать |
+| return on investment (ROI) | возврат инвестиций (ROI) |
 | SDLC | SDLC |
 | select | выбрать |
 | senior test manager | старший руководитель тестирования |
 | summarize | обобщить |
 | test activity | активность тестирования |
 | Test Management Expert | руководитель тестирования экспертного уровня |
+| test plan | план тестирования |
 | test progress dashboard | сводная таблица прогресса тестирования |
 | test tools | инструменты тестирования |
 | three-point estimation | оценка по трем точкам |
