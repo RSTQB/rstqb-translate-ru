@@ -469,18 +469,25 @@
 | AI chatbot | ИИ-чатбот |
 | analyze | проанализировать |
 | apply | применить |
+| auditability | Проверяемость |
 | back-to-back testing | сравнительное тестирование |
 | backlog | набор планируемых задач (бэклог) |
+| calculation testing | Тестирование вычислений |
 | classify | классифицировать |
 | coaching | наставничество (коучинг) |
 | compare | сравнить |
 | component integration | интеграция компонентов |
 | construct | конструировать |
 | Context window | Контекстное окно |
+| continuous automated compliance validation | Непрерывная автоматизированная валидация соответствия |
+| control testing | Тестирование средств контроля |
 | coordinate | координировать |
 | create | создать |
 | critical success factor | решающий фактор успеха |
 | critique | критиковать |
+| data accuracy | Точность данных |
+| data consistency | Согласованность данных |
+| data reconciliation | Сверка данных |
 | deconstruct | разобрать |
 | Deep learning | Глубокое обучение |
 | defect triage committee | комиссия по сортировке дефектов |
@@ -496,6 +503,7 @@
 | Embedding | Векторное представление |
 | equivalence partition | эквивалентная область |
 | evaluate | оценить |
+| evidence-based testing | Тестирование на основе доказательств |
 | exemplify | объяснить на примерах |
 | explain | объяснить |
 | exploratory testing | исследовательское тестирование |
@@ -545,6 +553,7 @@
 | ongoing | непрерывно |
 | organizational context | организационный контекст |
 | outline | выделить |
+| periodic risk assessment | Периодическая оценка рисков |
 | plan | планировать |
 | plan-do-check-act cycle | цикл «Планирование — выполнение — проверка — корректировка» |
 | planning poker | покер планирования |
@@ -562,9 +571,13 @@
 | Reasoning LLM | Рассуждающая большая языковая модель |
 | recall | запомнить |
 | recognize | узнать |
+| regulatory change-driven testing | Тестирование, обусловленное изменениями регуляторных требований |
 | release | выпуск программного продукта |
 | Retrieval-augmented generation (RAG) | Генерация с дополненной выборкой (RAG) |
 | return on investment (ROI) | возврат инвестиций (ROI) |
+| risk acceptance | Принятие риска |
+| risk avoidance | Избежание риска |
+| risk transfer | Передача риска |
 | SDLC | SDLC |
 | select | выбрать |
 | senior test manager | старший руководитель тестирования |
@@ -574,6 +587,7 @@
 | smoke test | тестирование минимальной работоспособности (smoke) |
 | stakeholders | заинтересованные стороны |
 | state transition diagram | диаграмма перехода состояний |
+| substantive testing | Тестирование по существу |
 | summarize | обобщить |
 | supporting company | сторонняя организация (поставщик) |
 | Symbolic AI | Символический ИИ |
@@ -589,6 +603,7 @@
 | test tools | инструменты тестирования |
 | three-point estimation | оценка по трем точкам |
 | time to market | Время до начала эксплуатации |
+| time travel testing | Тестирование с изменением времени |
 | TME | руководитель тестирования |
 | Tokenization | Токенизация |
 | training provider | организатор обучения |
