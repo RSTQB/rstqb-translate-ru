@@ -466,3 +466,34 @@
 | white-box test technique | тестирование методом белого ящика |
 | Wideband Delphi | широкополосный метод Дельфи |
 | wild pointer | дикий указатель |
+| analytical test strategy | аналитическая стратегия тестирования |
+| methodical test strategy | методическая стратегия тестирования |
+| model-based test strategy | стратегия тестирования на основе модели |
+| process-compliant test strategy | стратегия тестирования на основе процессов |
+| reactive test strategy | реактивная стратегия тестирования |
+| regression-averse test strategy | анти-регрессионная стратегия тестирования |
+| test practice | практика тестирования |
+| organizational quality goal | цель организации в области качества |
+| DEI principles | принципы DEI |
+| psychological safety | психологическая безопасность |
+| test team advocacy | представление и защита интересов команды тестирования |
+| quality enablement | создание условий для обеспечения качества |
+| time-to-learn | время до внедрения усовершенствования |
+| service level agreement | соглашение об уровне обслуживания |
+| third-party | третья сторона |
+| defect prediction | прогнозирование дефектов |
+| mutation analysis | мутационный анализ |
+| change management | Управление изменениями |
+| cost-benefit analysis | анализ затрат и выгод |
+| outlier | выброс |
+| standard deviation | стандартное отклонение |
+| value-based prioritization | расстановка приоритетов с учётом ценности |
+| test monitoring | мониторинг тестирования |
+| test reporting | отчетность тестирования |
+| cause-and-effect diagram | причинно-следственная диаграмма |
+| goal-question-metric | «Цель — Вопрос — Метрика» |
+| Pareto chart | диаграмма Парето |
+| scatter plot | диаграмма рассеяния |
+| escaped defect rate | доля пропущенных дефектов |
+| test framework | методологическая основа тестирования |
+| satisfaction | удовлетворённость |
