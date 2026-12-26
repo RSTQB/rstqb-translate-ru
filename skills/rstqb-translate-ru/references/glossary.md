@@ -473,6 +473,7 @@
 | classify | классифицировать |
 | coaching | наставничество (коучинг) |
 | compare | сравнить |
+| component integration | интеграция компонентов |
 | construct | конструировать |
 | coordinate | координировать |
 | create | создать |
@@ -480,14 +481,20 @@
 | critique | критиковать |
 | deconstruct | разобрать |
 | defect triage committee | комиссия по сортировке дефектов |
+| Definition of Done | критерии завершенности |
+| Definition of Ready | критерии готовности |
+| deployment | развертывание |
 | design | проектировать |
 | detect | обнаружить |
 | differentiate | различить |
 | director of testing/quality | директор по качеству |
 | distinguish | выделить |
+| domain-driven design | проектирование на основе знания предметной области |
 | evaluate | оценить |
 | exemplify | объяснить на примерах |
 | explain | объяснить |
+| Extrapolation | экстраполяция |
+| extreme programming | экстремальное программирование |
 | functional testing | функциональное тестирование |
 | generate | генерировать |
 | give examples | привести примеры |
@@ -523,23 +530,35 @@
 | prioritize | расставить приоритеты |
 | process metrics | метрики процесса |
 | produce | произвести |
+| product backlog | набор планируемых задач продукта |
 | product metrics | метрики продукта |
 | project metrics | метрики проекта |
 | recall | запомнить |
 | recognize | узнать |
+| release | выпуск программного продукта |
 | return on investment (ROI) | возврат инвестиций (ROI) |
 | SDLC | SDLC |
 | select | выбрать |
 | senior test manager | старший руководитель тестирования |
+| service tests | сервисные тесты |
+| smoke test | тестирование минимальной работоспособности (smoke) |
+| stakeholders | заинтересованные стороны |
+| state transition diagram | диаграмма перехода состояний |
 | summarize | обобщить |
+| supporting company | сторонняя организация (поставщик) |
 | test activity | активность тестирования |
+| test environment items | элементы тестового окружения |
 | Test Management Expert | руководитель тестирования экспертного уровня |
+| test monitoring and test control | мониторинг тестирования и контроль тестирования |
 | test plan | план тестирования |
 | test progress dashboard | сводная таблица прогресса тестирования |
 | test tools | инструменты тестирования |
 | three-point estimation | оценка по трем точкам |
+| time to market | Время до начала эксплуатации |
 | TME | руководитель тестирования |
 | training provider | организатор обучения |
+| UI tests | тесты пользовательского интерфейса |
+| unit tests | модульные тесты |
 | usability evaluation | Оценка практичности |
 | use | использовать |
 | work products | рабочие продукты |
