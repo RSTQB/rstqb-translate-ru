@@ -492,6 +492,7 @@
 | generate | генерировать |
 | give examples | привести примеры |
 | goal question metric (GQM) | Цель - Вопрос - Метрика |
+| human-centered design | Проектирование, ориентированное на человека |
 | hypothesize | выдвинуть гипотезу |
 | implement | реализовать |
 | improvement implementation strategy | стратегия внедрения усовершенствований |
@@ -539,6 +540,7 @@
 | three-point estimation | оценка по трем точкам |
 | TME | руководитель тестирования |
 | training provider | организатор обучения |
+| usability evaluation | Оценка практичности |
 | use | использовать |
 | work products | рабочие продукты |
 | workshop | обсуждение |
