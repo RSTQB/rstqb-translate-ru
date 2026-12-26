@@ -466,20 +466,70 @@
 | white-box test technique | тестирование методом белого ящика |
 | Wideband Delphi | широкополосный метод Дельфи |
 | wild pointer | дикий указатель |
+| analyze | проанализировать |
+| apply | применить |
+| backlog | набор планируемых задач (бэклог) |
+| classify | классифицировать |
+| coaching | наставничество (коучинг) |
+| compare | сравнить |
+| construct | конструировать |
+| coordinate | координировать |
+| create | создать |
 | critical success factor | решающий фактор успеха |
+| critique | критиковать |
+| deconstruct | разобрать |
+| design | проектировать |
+| detect | обнаружить |
+| differentiate | различить |
 | director of testing/quality | директор по качеству |
+| distinguish | выделить |
+| evaluate | оценить |
+| exemplify | объяснить на примерах |
+| explain | объяснить |
+| generate | генерировать |
+| give examples | привести примеры |
+| goal question metric (GQM) | Цель - Вопрос - Метрика |
+| hypothesize | выдвинуть гипотезу |
+| implement | реализовать |
 | improvement implementation strategy | стратегия внедрения усовершенствований |
 | improvement opportunity | возможность для совершенствования |
 | Initiating, Diagnosing, Establishing, Acting, Learning | инициирование, диагностика, установление, действие и обучение |
+| interpret | интерпретировать |
+| interview | собеседование |
+| judge | судить |
 | lessons learned | извлечённые уроки |
+| Level 1: Remember | запомнить |
+| Level 2: Understand | понять |
+| Level 3: Apply | применить |
+| Level 4: Analyze | проанализировать |
+| Level 5: Evaluate | оценить |
+| Level 6: Create | создать |
 | managerial review | управленческое рецензирование |
 | milestone | веха |
 | milestone tracking | отслеживание вех |
+| monitor | контролировать |
+| ongoing | непрерывно |
 | organizational context | организационный контекст |
+| outline | выделить |
+| plan | планировать |
 | plan-do-check-act cycle | цикл «Планирование — выполнение — проверка — корректировка» |
 | precise measurable assertion | точная и измеримая проверка условия |
+| prepare | подготовить |
+| prioritize | расставить приоритеты |
+| produce | произвести |
+| recall | запомнить |
+| recognize | узнать |
 | SDLC | SDLC |
+| select | выбрать |
 | senior test manager | старший руководитель тестирования |
+| summarize | обобщить |
+| test activity | активность тестирования |
 | Test Management Expert | руководитель тестирования экспертного уровня |
 | test progress dashboard | сводная таблица прогресса тестирования |
+| test tools | инструменты тестирования |
+| three-point estimation | оценка по трем точкам |
 | TME | руководитель тестирования |
+| training provider | организатор обучения |
+| use | использовать |
+| work products | рабочие продукты |
+| workshop | обсуждение |
