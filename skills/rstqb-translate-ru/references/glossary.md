@@ -478,12 +478,12 @@
 | psychological safety | психологическая безопасность |
 | test team advocacy | представление и защита интересов команды тестирования |
 | quality enablement | создание условий для обеспечения качества |
-| time-to-learn | время до внедрения усовершенствования |
+| time-to-learn | время до внедрения улучшения |
 | service level agreement | соглашение об уровне обслуживания |
 | third-party | третья сторона |
 | defect prediction | прогнозирование дефектов |
 | mutation analysis | мутационный анализ |
-| change management | Управление изменениями |
+| change management | управление изменениями |
 | cost-benefit analysis | анализ затрат и выгод |
 | outlier | выброс |
 | standard deviation | стандартное отклонение |
