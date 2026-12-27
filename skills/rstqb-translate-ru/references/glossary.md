@@ -465,4 +465,3 @@
 | Website Analysis and Measurement Inventory | лист оценки и анализа веб-сайтов |
 | white-box test technique | тестирование методом белого ящика |
 | Wideband Delphi | широкополосный метод Дельфи |
-| wild pointer | дикий указатель |
