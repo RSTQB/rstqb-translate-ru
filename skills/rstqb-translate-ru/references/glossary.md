@@ -471,7 +471,7 @@
 | model-based test strategy | стратегия тестирования на основе модели |
 | process-compliant test strategy | стратегия тестирования на основе процессов |
 | reactive test strategy | реактивная стратегия тестирования |
-| regression-averse test strategy | анти-регрессионная стратегия тестирования |
+| regression-averse test strategy | стратегия тестирования, направленная на предотвращение регрессии |
 | test practice | практика тестирования |
 | organizational quality goal | цель организации в области качества |
 | DEI principles | принципы DEI |
