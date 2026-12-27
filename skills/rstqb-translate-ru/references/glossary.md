@@ -469,7 +469,7 @@
 | analytical test strategy | аналитическая стратегия тестирования |
 | methodical test strategy | методическая стратегия тестирования |
 | model-based test strategy | стратегия тестирования на основе модели |
-| process-compliant test strategy | стратегия тестирования на основе процессов |
+| process-compliant test strategy | стратегия тестирования в соответствии с установленными процессами |
 | reactive test strategy | реактивная стратегия тестирования |
 | regression-averse test strategy | стратегия тестирования, направленная на предотвращение регрессии |
 | test practice | практика тестирования |
