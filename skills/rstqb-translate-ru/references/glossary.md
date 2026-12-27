@@ -495,5 +495,5 @@
 | Pareto chart | диаграмма Парето |
 | scatter plot | диаграмма рассеяния |
 | escaped defect rate | доля пропущенных дефектов |
-| test framework | методологическая основа тестирования |
+| test framework | фреймворк тестирования |
 | satisfaction | удовлетворённость |
