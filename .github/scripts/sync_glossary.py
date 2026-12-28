@@ -1,4 +1,4 @@
-"""Сверить глоссарий с ISTQB, сохранив порядок строк и дополнения RSTQB."""
+"""Синхронизировать glossary.md с англо-русскими парами ISTQB."""
 
 import html
 import json
@@ -83,20 +83,19 @@ def sync():
     old = read_table(rows)
     official = download()
 
-    # Замена значения сохраняет позицию термина. Новые строки идут в порядке API.
-    merged = old | official
-    table = "".join(f"| {en} | {ru} |\n" for en, ru in merged.values())
-    if read_table(table) != merged:
+    table = "".join(f"| {en} | {ru} |\n" for en, ru in official.values())
+    if read_table(table) != official:
         raise ValueError("Ошибка формирования таблицы")
     result = heading + HEADER + table
     if result == source:
         print(f"Изменений нет. Сверено пар ISTQB — {len(official)}.")
         return
 
-    added = len(merged) - len(old)
-    changed = sum(merged[key] != value for key, value in old.items())
+    added = len(official.keys() - old.keys())
+    removed = len(old.keys() - official.keys())
+    changed = sum(old[key] != official[key] for key in old.keys() & official.keys())
     print(f"По данным [ISTQB](https://glossary.istqb.org/) добавлено {added}, "
-          f"изменено {changed}. Всего пар в глоссарии — {len(merged)}.")
+          f"изменено {changed}, удалено {removed}. Всего пар — {len(official)}.")
     GLOSSARY.write_text(result, encoding="utf-8")
 
 
