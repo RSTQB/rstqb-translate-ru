@@ -466,3 +466,8 @@
 | white-box test technique | тестирование методом белого ящика |
 | Wideband Delphi | широкополосный метод Дельфи |
 | wild pointer | дикий указатель |
+| director of testing/quality | директор по качеству |
+| SDLC | SDLC |
+| senior test manager | старший руководитель тестирования |
+| Test Management Expert | руководитель тестирования экспертного уровня |
+| TME | руководитель тестирования |
